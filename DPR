@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Durans Party Rentals | Lorain County Party Rentals</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f7f9ff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #1b4fff;
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 80px 8%;
+      text-align: center;
+      background: linear-gradient(rgba(27,79,255,0.85), rgba(27,79,255,0.85)), url('https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+    }
+
+    .hero h2 {
+      font-size: 46px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ffcc00;
+      color: #111;
+      padding: 14px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 8px;
+    }
+
+    section {
+      padding: 55px 8%;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 28px;
+      color: #1b4fff;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #1b4fff;
+      margin-bottom: 10px;
+    }
+
+    .highlight {
+      background: #fff3b0;
+      border-left: 6px solid #ffcc00;
+      padding: 25px;
+      border-radius: 10px;
+      max-width: 900px;
+      margin: auto;
+      font-size: 18px;
+    }
+
+    .why {
+      background: white;
+    }
+
+    form {
+      max-width: 700px;
+      margin: auto;
+      background: white;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 13px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    button {
+      width: 100%;
+      background: #1b4fff;
+      color: white;
+      padding: 15px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 28px 8%;
+    }
+
+    @media (max-width: 700px) {
+      .hero h2 {
+        font-size: 34px;
+      }
+
+      nav {
+        margin-top: 12px;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px 10px 0 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Durans Party Rentals</h1>
+    <nav>
+      <a href="#rentals">Rentals</a>
+      <a href="#delivery">Delivery</a>
+      <a href="#booking">Book Now</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Make Your Event Unforgettable</h2>
+    <p>Tables, chairs, tents, and inflatables for parties, birthdays, graduations, school events, church events, and more.</p>
+    <a class="btn" href="#booking">Book Now</a>
+    <a class="btn" href="#contact">Get a Quote</a>
+  </section>
+
+  <section id="rentals">
+    <h2>Our Rentals</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Inflatables</h3>
+        <p>Fun inflatable rentals perfect for birthdays, family parties, and community events.</p>
+      </div>
+      <div class="card">
+        <h3>Tables</h3>
+        <p>Clean, sturdy tables for food, gifts, guests, and event setups.</p>
+      </div>
+      <div class="card">
+        <h3>Chairs</h3>
+        <p>Comfortable chairs for parties, graduations, cookouts, and gatherings.</p>
+      </div>
+      <div class="card">
+        <h3>Tents</h3>
+        <p>Protect your guests from sun or rain with dependable tent rentals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <h2>Delivery Area</h2>
+    <div class="highlight">
+      <p><strong>Free delivery in Lorain County, Ohio!</strong></p>
+      <p>We proudly serve Lorain County with free delivery. Outside of Lorain County, delivery is available for an extra fee based on how far the event location is.</p>
+    </div>
+  </section>
+
+  <section class="why">
+    <h2>Why Choose Durans Party Rentals?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Reliable Service</h3>
+        <p>We work hard to deliver and set up on time for your event.</p>
+      </div>
+      <div class="card">
+        <h3>Clean Equipment</h3>
+        <p>Our rentals are cleaned and prepared before each event.</p>
+      </div>
+      <div class="card">
+        <h3>Easy Payments</h3>
+        <p>We accept online payments and in-person payments.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <h2>Request a Booking</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="tel" placeholder="Phone Number" required />
+      <input type="email" placeholder="Email Address" />
+      <input type="date" required />
+      <input type="text" placeholder="Event Address" required />
+      <select required>
+        <option value="">What do you want to rent?</option>
+        <option>Inflatable</option>
+        <option>Tables</option>
+        <option>Chairs</option>
+        <option>Tent</option>
+        <option>Multiple Items</option>
+      </select>
+      <select required>
+        <option value="">Payment Preference</option>
+        <option>Online Payment</option>
+        <option>In-Person Payment</option>
+      </select>
+      <textarea rows="5" placeholder="Tell us about your event"></textarea>
+      <button type="submit">Send Booking Request</button>
+    </form>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <div class="highlight">
+      <p><strong>Durans Party Rentals</strong></p>
+      <p>Serving Lorain County, Ohio and nearby areas.</p>
+      <p>Phone: Add your phone number here</p>
+      <p>Email: Add your email here</p>
+      <p>Facebook / Instagram: Add your links here</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Durans Party Rentals. All rights reserved.</p>
+  </footer>
+</body>
+</html>
